@@ -15,6 +15,9 @@
   "trustedDependencies": [
     "@shopify/plugin-cloudflare"
   ],
+  "engines": {
+    "node": "^22.20.0 || >=24.5.0"
+  },
   "author": "mitch",
   "private": true
 }
